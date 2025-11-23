@@ -1,9 +1,9 @@
 {
-	"name": "vscode-mysql-client2",
+	"name": "vscode-mysql-client-exaland",
 	"displayName": "MySQL",
 	"description": "Database Client for vscode",
-	"version": "3.9.8",
-	"publisher": "cweijan",
+	"version": "1.0.0",
+	"publisher": "exaland",
 	"icon": "resources/logo.png",
 	"engines": {
 		"vscode": "^1.51.0"
@@ -20,13 +20,13 @@
 		"Redis"
 	],
 	"bugs": {
-		"url": "https://github.com/cweijan/vscode-database-client/issues",
-		"email": "cweijan@163.com"
+		"url": "https://github.com/exaland/vscode-database-client/issues",
+		"email": "exaland@gmail.com"
 	},
-	"homepage": "https://github.com/cweijan/vscode-database-client/blob/master/README.md",
+	"homepage": "https://github.com/exaland/vscode-database-client/blob/master/README.md",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/cweijan/vscode-database-client.git"
+		"url": "https://github.com/exaland/vscode-database-client.git"
 	},
 	"activationEvents": [
 		"onCommand:mysql.connection.add",

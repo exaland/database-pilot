@@ -23,7 +23,9 @@ module.exports = [
         externals: {
             vscode: 'commonjs vscode',
             mockjs: 'mockjs vscode',
-            'mongodb-client-encryption':'mongodb-client-encryption'
+            'mongodb-client-encryption':'mongodb-client-encryption',
+            'pg-cloudflare': 'commonjs pg-cloudflare',
+            'cloudflare:sockets': 'commonjs cloudflare:sockets'
         },
         resolve: {
             extensions: ['.ts', '.js'],
