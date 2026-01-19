@@ -20,13 +20,13 @@
 		"Redis"
 	],
 	"bugs": {
-		"url": "https://github.com/exaland/vscode-database-client/issues",
+		"url": "https://github.com/exaland/database-pilot/issues",
 		"email": "exaland@gmail.com"
 	},
-	"homepage": "https://github.com/exaland/vscode-database-client/blob/master/README.md",
+	"homepage": "https://github.com/exaland/database-pilot/blob/master/README.md",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/exaland/vscode-database-client.git"
+		"url": "https://github.com/exaland/database-pilot.git"
 	},
 	"activationEvents": [
 		"onCommand:mysql.connection.add",
