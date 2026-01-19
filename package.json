@@ -1,10 +1,10 @@
 {
-	"name": "vscode-mysql-client-exaland",
-	"displayName": "MySQL",
+	"name": "database-pilot",
+	"displayName": "Database Pilot",
 	"description": "Database Client for vscode",
 	"version": "1.0.0",
 	"publisher": "exaland",
-	"icon": "resources/logo.png",
+	"icon": "resources/logo_new.png",
 	"engines": {
 		"vscode": "^1.51.0"
 	},
@@ -108,6 +108,12 @@
 			]
 		},
 		"commands": [
+			{
+				"command": "mysql.ssh.manager",
+				"title": "🖥️ SSH Manager - Gestionnaire de Serveurs SSH",
+				"category": "MySQL",
+				"icon": "$(server)"
+			},
 			{
 				"command": "mysql.struct.diff",
 				"title": "%command.struct.diff%",
@@ -570,17 +576,17 @@
 				},
 				{
 					"command": "mysql.connection.edit",
-					"when": "view =~ /cweijan.+?ql/ && viewItem =~ /^(connection|esConnection|redisConnection|ftpConnection|sshConnection)$/",
+					"when": "view =~ /cweijan.+?ql/ && viewItem =~ /^(connection|esConnection|redisConnection|ftpConnection|sshConnection|firebaseConnection)$/",
 					"group": "1_mysql@2"
 				},
 				{
 					"command": "mysql.connection.disable",
-					"when": "view =~ /cweijan.+?ql/ && viewItem =~ /^(connection|esConnection|redisConnection|ftpConnection)$/",
+					"when": "view =~ /cweijan.+?ql/ && viewItem =~ /^(connection|esConnection|redisConnection|ftpConnection|firebaseConnection)$/",
 					"group": "1_mysql@4"
 				},
 				{
 					"command": "mysql.host.copy",
-					"when": "view =~ /cweijan.+?ql/ && viewItem =~ /^(connection|esConnection|redisConnection)$/",
+					"when": "view =~ /cweijan.+?ql/ && viewItem =~ /^(connection|esConnection|redisConnection|firebaseConnection)$/",
 					"group": "1_mysql@6"
 				},
 				{
@@ -620,7 +626,7 @@
 				},
 				{
 					"command": "mysql.connection.delete",
-					"when": "view =~ /cweijan.+?ql/ && viewItem =~ /^(connection|esConnection|redisConnection|ftpConnection|sshConnection)$/",
+					"when": "view =~ /cweijan.+?ql/ && viewItem =~ /^(connection|esConnection|redisConnection|ftpConnection|sshConnection|firebaseConnection)$/",
 					"group": "10mysql@2"
 				},
 				{
@@ -1017,6 +1023,7 @@
 		"build": "webpack --progress --mode=production",
 		"lib": "webpack --config webpack.config.lib.js --progress -p",
 		"publich": "vsce publish",
+		"package": "vsce package",
 		"vscode:prepublish": "npm run build"
 	},
 	"devDependencies": {
@@ -1053,6 +1060,7 @@
 	},
 	"dependencies": {
 		"@exasol/exasol-driver-ts": "^0.3.0",
+		"@google-cloud/firestore": "^8.2.0",
 		"@types/ws": "^8.18.0",
 		"axios": "^0.21.1",
 		"bson": "^4.7.2",
