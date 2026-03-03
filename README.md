@@ -6,6 +6,9 @@
 
 The PRO Version are Available in Extra just BuymeCoffee for get it
 
+> [Get PRO VERSION NOW !](https://www.patreon.com/posts/vscode-database-152095473?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link)
+
+
 
 <a href="https://www.buymeacoffee.com/exaland" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 

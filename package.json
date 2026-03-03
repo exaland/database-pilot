@@ -2,7 +2,7 @@
 	"name": "database-pilot",
 	"displayName": "Database Pilot",
 	"description": "Database Client for vscode",
-	"version": "1.0.0",
+	"version": "1.0.2",
 	"publisher": "exaland",
 	"icon": "resources/logo_new.png",
 	"engines": {
